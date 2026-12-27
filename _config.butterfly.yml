@@ -1,0 +1,29 @@
+favicon: /img/favicon.ico
+
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  分类: /categories/ || fas fa-folder-open
+  标签: /tags/ || fas fa-tags
+
+aside:
+  card_author:
+    button:
+      text: 查看本站源码
+      link: https://github.com/black-pap/black-pap.github.io
+  card_announcement:
+    content: 欢迎阅读 black报！
+  card_archives:
+    format: YYYY年M月
+
+index_post_content:
+  method: 2
+
+footer:
+  owner:
+    enable: false
+  custom_text: © black报
+
+error_404:
+  enable: true
+  subtitle: 抱歉，找不到这个页面。
