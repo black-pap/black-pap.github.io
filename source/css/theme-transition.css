@@ -1,0 +1,27 @@
+/* 与 Butterfly 卡片的 0.3 秒过渡同步，保留导航和侧栏自身的位移动画。 */
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    --theme-fade: background-color .3s, color .3s, border-color .3s;
+  }
+
+  body,
+  #page-header::before,
+  #footer::before,
+  #footer .footer-other,
+  #blog-info,
+  #post-meta,
+  #sidebar-menus .menus_items,
+  :where(h1, h2, h3, h4, h5, h6, hr, blockquote, th, td),
+  .container :where(pre, code, .highlight, .highlight-tools) {
+    transition: var(--theme-fade);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #content-inner > :first-child,
+  #content-inner .card-widget,
+  #content-inner .recent-post-item,
+  #content-inner img {
+    transition: none;
+  }
+}

@@ -1,0 +1,17 @@
+name: 建议与纠错
+description: 推荐下一期选题、提出网站改进建议，或指出文章中的错误。
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 你的建议或更正
+      description: 想读什么、希望改进什么？纠错时请标出原文，并说明正确的内容。
+    validations:
+      required: true
+  - type: input
+    id: article
+    attributes:
+      label: 相关文章或参考链接
+      description: 如需纠错，请附上文章链接，方便编辑核对。

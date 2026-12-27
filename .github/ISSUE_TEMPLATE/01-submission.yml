@@ -1,0 +1,22 @@
+name: 投稿与线索
+description: 向 black报 提交可公开的稿件、图片或新闻线索。
+title: "[投稿] "
+labels: ["投稿"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **稿件、附件和你的 GitHub 用户名都会公开。**
+        匿名投稿或涉及隐私时，请改用[编辑列表](https://black-pap.github.io/contact/#%E7%BC%96%E8%BE%91%E5%88%97%E8%A1%A8)中的洛谷主页私信编辑。
+  - type: textarea
+    id: content
+    attributes:
+      label: 稿件或线索
+      description: 可以直接写正文、附上图片，或用一两句话告诉我们发生了什么。
+    validations:
+      required: true
+  - type: input
+    id: byline
+    attributes:
+      label: 刊登署名
+      description: 请填写希望刊登的笔名。仅提供线索时可以留空。
