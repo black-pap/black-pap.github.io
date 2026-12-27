@@ -5,6 +5,7 @@ menu:
   归档: /archives/ || fas fa-archive
   分类: /categories/ || fas fa-folder-open
   标签: /tags/ || fas fa-tags
+  联系编辑部: /contact/ || fas fa-envelope
 
 aside:
   card_author:
