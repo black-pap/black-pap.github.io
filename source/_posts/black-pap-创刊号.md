@@ -1,6 +1,7 @@
 ---
 title: black-pap 创刊号
 date: 2026-12-27 11:38:53
+description: black报为什么创刊？从机房的 AC 和 WA 说起，认识「史记」「杂谈」「树洞」和「客窗」四个栏目，了解如何投稿。
 tags:
 ---
 

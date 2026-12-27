@@ -3,6 +3,15 @@ favicon: /img/black-cat.png
 avatar:
   img: /img/black-pap.png
 
+math:
+  use: mathjax
+  # scripts/mathjax.js 按正文中的公式启用，文章头部可显式指定 mathjax: true 或 false。
+  per_page: false
+
+structured_data:
+  enable: true
+  alternate_name: [black-pap]
+
 inject:
   head:
     - <link rel="stylesheet" href="/css/theme-transition.css">
