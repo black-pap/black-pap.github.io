@@ -40,6 +40,13 @@ hexo.extend.filter.register('marked:extensions', extensions => {
   })
 })
 
-hexo.extend.filter.register('template_locals', ({ page }) => {
-  page.mathjax ??= page.content?.includes('class="math-tex"')
+// Butterfly 5.7.3 的 per_page 只覆盖文章和普通页面，列表页也启用同一加载器。
+hexo.extend.filter.register('template_locals', ({ page, theme }) => {
+  if (theme.math.use === 'mathjax' && theme.math.per_page) page.mathjax = true
+})
+
+// 首页、归档等没有 #article-container，避免主题的 MathJax 加载器提前退出。
+hexo.extend.filter.register('after_render:html', (html, { page }) => {
+  if (!page.mathjax) return
+  return html.replace("const article = document.getElementById('article-container')", '$& || document.body')
 })

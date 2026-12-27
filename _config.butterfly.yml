@@ -5,8 +5,7 @@ avatar:
 
 math:
   use: mathjax
-  # scripts/mathjax.js 按正文中的公式启用，文章头部可显式指定 mathjax: true 或 false。
-  per_page: false
+  per_page: true
 
 structured_data:
   enable: true
