@@ -1,0 +1,94 @@
+.editor-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  gap: 1rem;
+}
+
+.editor-card {
+  --ink: #211e1a;
+  --muted: #736856;
+  --line: #e8ddc6;
+  --link: #185a82;
+  padding: 1.3rem 1.45rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fffdf6;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-theme="dark"] .editor-card {
+  --ink: #fff5dc;
+  --muted: #c4b69d;
+  --line: #514838;
+  --link: #86d3ff;
+  background: #24211c;
+}
+
+.editor-card header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+
+.editor-initial {
+  display: grid;
+  place-items: center;
+  width: 2.85rem;
+  height: 2.85rem;
+  border-radius: 10px;
+  background: #ffc432;
+  color: #191719;
+  font: bold 1.5rem/1 "Songti SC", SimSun, serif;
+}
+
+.editor-card h3 {
+  margin: 0;
+  color: inherit;
+  font-size: 1.3rem;
+  line-height: 1.4;
+}
+
+.editor-role {
+  padding: 0 .55rem;
+  border-radius: 5px;
+  background: var(--ink);
+  color: var(--card-bg);
+  font-size: .86rem;
+}
+
+.editor-card dl {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: .45rem 1.25rem;
+  margin: 1rem 0 0;
+  padding-top: .85rem;
+  border-top: 1px dashed var(--line);
+}
+
+.editor-card dt { color: var(--muted); }
+.editor-card dd { margin: 0; }
+.editor-card a { color: var(--link); }
+.editor-qq { user-select: all; }
+
+.editor-card button {
+  margin-left: .8rem;
+  padding: 0 .7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: inherit;
+  font: inherit;
+  font-size: .9rem;
+}
+
+.editor-card button:hover {
+  background: #ffc432;
+  color: #191719;
+}
+
+.editor-card :focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}

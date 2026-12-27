@@ -1,4 +1,7 @@
-favicon: /img/favicon.ico
+favicon: /img/black-cat.png
+
+avatar:
+  img: /img/black-pap.png
 
 menu:
   首页: / || fas fa-home
