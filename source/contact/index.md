@@ -10,13 +10,13 @@ editors:
     role: 总编辑
     avatar: /img/wmlsxzh.webp
     luogu: https://www.luogu.com.cn/user/1761654
-    qq:
+    qq: 2590389437
     email:
   - name: BaoTx
     role: 技术编辑
     avatar: /img/BaoTx.jpg
     luogu: https://www.luogu.com.cn/user/344217
-    qq:
+    qq: 3568461640
     email:
 ---
 
