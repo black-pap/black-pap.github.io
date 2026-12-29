@@ -1,0 +1,43 @@
+.card-widget.card-tags.custom-aside-tags
+  if site.tags.length
+    .item-headline
+      i.fas.fa-tags
+      span= _p('aside.card_tags')
+    style.
+      .custom-aside-tags .tag-group {
+        margin-bottom: 1rem;
+      }
+      .custom-aside-tags .tag-group h4 {
+        margin: 0 0 0.5rem 0;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+      .custom-aside-tags .tag-cloud {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.4rem 0.5rem;
+        padding: 0;
+        margin: 0;
+      }
+      .custom-aside-tags .tag-link {
+        display: inline-block;
+        padding: 0 0.15em;
+        color: var(--font-color);
+        text-decoration: none;
+        line-height: 1.4;
+        transition: color 0.2s;
+      }
+      .custom-aside-tags .tag-link:hover {
+        color: var(--text-hover);
+        text-decoration: underline;
+      }
+    .card-tag-cloud
+      each group in tag_groups || []
+        .tag-group
+          h4= group.label
+          .tag-cloud
+            each tag in group.tags
+              - var count = tag.length || 1
+              - var fontSize = (0.85 + Math.min(count, 6) * 0.08).toFixed(2)
+              a.tag-link(href=url_for(tag.path) style='font-size:' + fontSize + 'rem')= tag.name

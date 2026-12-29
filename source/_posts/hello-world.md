@@ -2,8 +2,11 @@
 title: 你好，世界！
 date: 2026-12-27 11:13:35
 description: black报使用 Hexo 搭建。这篇入门指南介绍如何新建文章、在本地预览并发布到 GitHub Pages。
-categories: 教程
-tags: [Hexo, GitHub Pages]
+categories: 
+  - 其他
+tags: 
+  - "author:Black-Pap"
+  - "time:2026-12"
 ---
 欢迎来到 black报！本站使用 [Hexo](https://hexo.io/zh-cn/) 搭建。下面从新建一篇文章开始，介绍本站的发布流程。
 
