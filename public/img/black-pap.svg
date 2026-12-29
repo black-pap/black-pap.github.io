@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">black报</title>
+  <desc id="desc">一只耳边夹着红铅笔的黑猫正读着 black报，报纸左下角印着机房的命令行提示符。</desc>
+  <rect width="1024" height="1024" fill="#ffc432"/>
+  <g fill="#191719" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Pencil -->
+    <g transform="translate(878 223) rotate(34)">
+      <path d="M-33 95 0 0 33 95V351H-33Z" fill="#fff4d9" stroke="#191719" stroke-width="17"/>
+      <path d="M-15 46 0 0 15 46Q0 53-15 46"/>
+      <path d="M-32 96Q-21 80-10 94Q0 79 10 94Q21 80 32 96V350H-32Z" fill="#ff4d2d" stroke="#191719" stroke-width="12"/>
+      <path d="M-12 101V283" stroke="#ff9161" stroke-width="9"/>
+    </g>
+
+    <!-- The night editor -->
+    <g transform="rotate(-3 510 408)">
+      <path d="M233 551C196 508 179 417 220 335C208 282 216 188 249 125Q256 109 274 117C319 135 374 175 409 210Q455 197 481 198L468 177Q493 176 519 196Q538 175 567 176L552 199Q590 200 623 210C657 173 715 131 755 119Q772 113 777 132C799 212 791 274 780 334C831 412 807 533 772 572Z"/>
+      <path fill="#ff6843" d="M265 282Q256 230 278 170Q316 188 357 227Q301 246 265 282M675 228Q714 190 747 172Q758 220 743 281Q713 249 675 228"/>
+      <path d="M266 258 293 275 262 295M741 255 716 277 751 290"/>
+      <g fill="#fff7df">
+        <ellipse cx="388" cy="359" rx="79" ry="86" transform="rotate(-10 388 359)"/>
+        <ellipse cx="632" cy="359" rx="79" ry="86" transform="rotate(10 632 359)"/>
+      </g>
+      <ellipse cx="412" cy="376" rx="40" ry="55"/>
+      <ellipse cx="608" cy="376" rx="40" ry="55"/>
+      <g fill="#fff7df">
+        <ellipse cx="399" cy="350" rx="11" ry="13"/>
+        <ellipse cx="595" cy="350" rx="11" ry="13"/>
+      </g>
+      <path d="M473 450Q494 468 510 440Q525 466 547 450" fill="none" stroke="#fff7df" stroke-width="11"/>
+      <path d="M490 419Q510 413 530 419Q536 423 529 431L517 442Q510 450 503 442L491 431Q484 423 490 419" fill="#ff724f"/>
+      <g fill="none" stroke-width="15" stroke="#191719">
+        <path d="M221 418 103 376M216 449 95 460M799 420 917 391M803 449 923 454"/>
+      </g>
+      <g fill="#fff7df">
+        <path d="M290 426Q251 408 204 411Q246 418 283 438Q296 442 290 426M277 446Q247 437 204 449Q247 448 275 458Q288 457 277 446"/>
+        <path d="M730 426Q769 408 816 413Q774 418 737 438Q724 442 730 426M743 446Q773 437 816 449Q773 448 745 458Q732 457 743 446"/>
+      </g>
+    </g>
+
+    <!-- Editorial marks -->
+    <path d="M147 239 175 267M112 308 154 318" stroke="#191719" stroke-width="20"/>
+    <path fill="#fff8e4" d="M476 53C485 94 489 100 526 109C491 115 483 124 476 165C467 124 462 117 425 109C460 101 468 93 476 53Z"/>
+
+    <!-- Two folded sheets, then the front page -->
+    <g transform="rotate(-5 512 638)">
+      <g stroke="#191719" stroke-width="21">
+        <path d="M146 526 896 526 823 859Q820 880 806 881L259 889Q241 887 237 868Z" fill="#ffda94"/>
+        <path d="M158 505 871 500 795 834Q792 846 777 846L236 856Q224 856 220 842L142 523Q138 505 158 505Z" fill="#fff6df"/>
+      </g>
+      <path d="M343 538H674" stroke="#191719" stroke-width="13"/>
+
+      <!-- Custom lettering: black报 -->
+      <g transform="translate(215 565)">
+        <g fill-rule="evenodd">
+          <path d="M0 5 44 0V47Q53 34 70 34C96 34 104 56 104 79C104 111 89 130 62 130Q44 130 33 121L15 130H9V22L0 19ZM44 62V104Q46 114 55 114C66 114 69 99 69 82C69 63 65 53 56 53Q49 53 44 62Z"/>
+          <path d="M107 5 151 0V112L161 115V127H105V115L116 112V22L107 19Z"/>
+          <path d="M170 58C170 42 189 34 213 34C240 34 256 43 256 66V106Q256 114 264 112V122Q257 130 241 130Q228 130 222 119Q211 130 193 130C176 130 165 120 165 103C165 80 187 76 222 71V61Q222 47 209 47Q204 47 200 50C205 63 199 71 185 71Q170 71 170 58ZM222 84C207 85 200 90 200 100Q200 113 210 113Q217 113 222 106Z"/>
+          <path d="M348 108C342 122 328 130 308 130C280 130 262 113 262 84C262 52 282 34 312 34C334 34 348 44 348 59Q348 75 331 75C315 75 311 64 316 50C304 47 297 57 297 78C297 100 306 110 321 110Q332 110 340 100Z"/>
+          <path d="M349 5 392 0V78L418 51 407 48V37H451V49L441 51 419 73 448 112 455 115V127H413L392 91V112L400 115V127H348V115L358 112V22L349 19Z"/>
+        </g>
+        <g transform="translate(464 1) scale(.92 1)" fill="none" stroke="#ed4628" stroke-width="16" stroke-linecap="square" stroke-linejoin="miter">
+          <path d="M8 34H45M30 8V115Q30 120 25 120H13M8 85 45 69"/>
+          <path d="M68 122V12H125Q124 38 117 38H102M69 60H124Q116 101 83 120M84 64Q95 104 129 119"/>
+        </g>
+      </g>
+
+      <!-- A terminal prompt for the computer lab -->
+      <path d="M223 716H795" stroke="#191719" stroke-width="14"/>
+      <path d="M229 747Q228 742 234 742H347Q352 742 352 747L357 817Q357 821 352 821H249Q243 821 242 816Z" fill="#ef4829"/>
+      <path d="M262 762 285 781 267 801M302 800H330" fill="none" stroke="#fff6df" stroke-width="12"/>
+      <path d="M387 752H558M388 781H557M389 811H505M601 752H783M599 781H778M597 811H746" fill="none" stroke="#191719" stroke-width="15" stroke-linecap="butt"/>
+
+      <!-- Paws -->
+      <g id="paw">
+        <path d="M193 512C193 482 207 459 236 459Q257 445 284 459C314 459 325 481 325 508Z" fill="#fff6df"/>
+        <path d="M193 504Q203 469 236 469Q259 456 282 469Q317 468 325 504C329 535 307 549 282 541Q259 555 235 541C210 548 189 535 193 504Z"/>
+        <path d="M233 513Q229 531 236 545M284 513Q288 531 281 545" fill="none" stroke="#fff6df" stroke-width="9"/>
+      </g>
+      <use href="#paw" transform="translate(1017 0) scale(-1 1)"/>
+    </g>
+  </g>
+</svg>

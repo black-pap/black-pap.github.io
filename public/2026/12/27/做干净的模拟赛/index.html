@@ -1,0 +1,345 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>做干净的模拟赛——赵飞羽的数据一定没有问题 | Black-Pap</title><meta name="author" content="Black报"><meta name="copyright" content="Black报"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="一场模拟赛怎样才算「干净」？BaoTx 从一句「绝不放水」写起，聊命题、数据审核和申诉，也聊选手在赛场上交到的朋友。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="做干净的模拟赛——赵飞羽的数据一定没有问题">
+<meta property="og:url" content="https://black-pap.github.io/2026/12/27/%E5%81%9A%E5%B9%B2%E5%87%80%E7%9A%84%E6%A8%A1%E6%8B%9F%E8%B5%9B/">
+<meta property="og:site_name" content="Black-Pap">
+<meta property="og:description" content="一场模拟赛怎样才算「干净」？BaoTx 从一句「绝不放水」写起，聊命题、数据审核和申诉，也聊选手在赛场上交到的朋友。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://black-pap.github.io/img/black-pap.png">
+<meta property="article:published_time" content="2026-12-27T05:06:26.000Z">
+<meta property="article:modified_time" content="2026-12-29T07:20:29.105Z">
+<meta property="article:author" content="Black报">
+<meta property="article:tag" content="author:BaoTx">
+<meta property="article:tag" content="mention:ee_feiyu_ee">
+<meta property="article:tag" content="object:OI">
+<meta property="article:tag" content="time:2026-12">
+<meta property="article:tag" content="type:娱乐">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://black-pap.github.io/img/black-pap.png"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "做干净的模拟赛——赵飞羽的数据一定没有问题",
+  "url": "https://black-pap.github.io/2026/12/27/%E5%81%9A%E5%B9%B2%E5%87%80%E7%9A%84%E6%A8%A1%E6%8B%9F%E8%B5%9B/",
+  "image": "https://black-pap.github.io/img/black-pap.png",
+  "datePublished": "2026-12-27T05:06:26.000Z",
+  "dateModified": "2026-12-29T07:20:29.105Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "BaoTx",
+      "url": "https://github.com/baotianxia"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/black-cat.png"><link rel="canonical" href="https://black-pap.github.io/2026/12/27/%E5%81%9A%E5%B9%B2%E5%87%80%E7%9A%84%E6%A8%A1%E6%8B%9F%E8%B5%9B/"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.3"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '做干净的模拟赛——赵飞羽的数据一定没有问题',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><link rel="stylesheet" href="/css/theme-transition.css"><meta name="generator" content="Hexo 8.1.2"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/black-pap.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">4</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">9</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">2</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/contact/"><i class="fa-fw fas fa-envelope"></i><span> 联系编辑部</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">Black-Pap</span></a><a class="nav-page-title" href="/"><span class="site-name">做干净的模拟赛——赵飞羽的数据一定没有问题</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/contact/"><i class="fa-fw fas fa-envelope"></i><span> 联系编辑部</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">做干净的模拟赛——赵飞羽的数据一定没有问题</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-27T05:06:26.000Z" title="发表于 2026-12-27 13:06:26">2026-12-27</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-29T07:20:29.105Z" title="更新于 2026-12-29 15:20:29">2026-12-29</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E5%8F%B2%E8%AE%B0/">史记</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><blockquote>
+<p><strong>编者按：</strong> 这篇<a target="_blank" rel="noopener" href="https://github.com/black-pap/black-pap.github.io/issues/1">来稿</a>采用新闻报道的写法，收录于「杂谈」栏目。文中所述事件及引语均出自原稿，投稿时未附佐证材料。</p>
+</blockquote>
+<p><em>原稿日期：2026年10月7日 10:00:00</em></p>
+<p>河南省实验中学信息学竞赛团队自组建以来，数年间从来没有在模拟赛数据上放过一次水，教练组拍胸脯起誓：</p>
+<p><strong>赵飞羽的模拟赛数据一定没有问题</strong></p>
+<p>Black 报记者 BaoTx</p>
+<h2 id="绝不放水"><a href="#绝不放水" class="headerlink" title="绝不放水"></a>绝不放水</h2><p>“你敢说，你们赵飞羽的模拟赛数据一次都没放过水？一点猫儿腻的事都没干过？”</p>
+<p>自从河南省实验中学信息学竞赛教练组在2023年河南省队选拔赛总结会上，公开表扬赵飞羽同学在多次模拟赛中数据完全真实可靠、从来没有一次放水的“壮举”之后，教练组组长便成为一个不断被人追问的对象。</p>
+<p>人们有理由怀疑：由于信息学奥赛获奖者可以免试保送上国内一流的重点大学，在这一巨大利益的驱动下，模拟赛数据注水、暗改测试点等各种幕后交易总是难免的。</p>
+<p>“别人我们管不了，但我敢保证，赵飞羽的模拟赛数据绝对没有问题！”</p>
+<p>教练组组长不仅敢拍胸脯，甚至还有点小小的得意，因为在他手里攥着一大把的故事可说。</p>
+<p>曾经有一位家长找上门来，希望给他的孩子在模拟赛中加10分使其进入一等奖的分数线，并傲慢地表示：“你们有什么要求尽管提，我全都可以满足。”但是河南省实验中学信息学竞赛教练组不为所动，断然拒绝。</p>
+<p>有一次，一个穿着入时的女士找到教练组，要求给她的儿子在模拟赛数据上“放点水”。临走时，还“无意”落下了一个内装4万元人民币的纸包。一经发现，教练组立马把她叫回并下了最后通牒：“劝你赶紧把钱拿走，否则，不仅你儿子失去参赛资格，我们还要公开通报这件事情。”</p>
+<p>还有一次，一个孩子差10分就可以获得模拟赛一等奖，家长希望能够通融，但教练组认为其程序设计有错误，不能加分。为此，这个家长和教练组争执了很长时间，并声称要到法院控告。</p>
+<p>时隔一年之后，教练组意外接到这位家长的一个电话，电话中说：“我一直在跟踪你们的模拟赛活动和对有关事件的处理，我发现，你们真的是完全按规则办事的，我佩服你们！”</p>
+<p>有时，教练组也接到某些方面的电话，请他们“高抬贵手”，把某人的孩子从模拟赛二等奖“升”为一等奖。哪想到，“一根筋”的教练组死活就是不给面子，唇枪舌剑之后，对方气得摔了电话。</p>
+<p>面对突如其来的信任危机，教练组并没有选择保持沉默或试图掩盖事情真相，相反，在最短的时间内发表公开声明：承担责任，严肃处理，决不姑息。同时，立即调查取证，在确认事实后对当事人给予了处罚。</p>
+<p>针对此事，河南省实验中学信息学竞赛教练组召集全体成员开会，每人签署自律承诺书。借此机会，教练组还提出全面改革模拟赛命题流程，收缩命题人员范围，实行教练组复评制度，并新增巡视员监督制度等一系列举措，为维护赵飞羽模拟赛数据的严肃性、公正性，增加了几道安全阀。</p>
+<p>有同行曾经评价说，赵飞羽的模拟赛数据是最规范、最让人放心的。</p>
+<h2 id="宗旨不变"><a href="#宗旨不变" class="headerlink" title="宗旨不变"></a>宗旨不变</h2><p>赵飞羽的模拟赛数据凭什么要做到一个干净的模拟赛？</p>
+<p>河南省实验中学信息学竞赛总教练在总结会上的致辞回答了这个问题。</p>
+<p>总教练表示：信息学模拟赛属于课外科学教育活动。作为组织方，教练组一贯坚持模拟赛的宗旨，即给那些学有余力的中学生提供学习计算机科学的机会，提高他们的逻辑思维能力和用计算机解决问题的能力。</p>
+<p>“模拟赛的宗旨，是从一开始就确立了的。”全程参与了河南省实验中学信息学竞赛团队创建工作、并带队出征多次省级以上竞赛的资深教练对此最有体会，也最有发言权。</p>
+<p>他一直收藏着几份具有“史料价值”的珍贵资料：一份是当年由他执笔撰写的《模拟赛命题规范草案》；一份是信息学竞赛前辈在团队创建纪念会上的讲话；还有一份是他和教练组十年前合作撰写的一篇论文《模拟赛与人才培养》。</p>
+<p>指着几近发黄的资料，资深教练介绍说：“我们在文章里写得清清楚楚，模拟赛不是目的，而是推动普及与提高的手段。宗旨一旦确定下来，就不能轻易改变。”</p>
+<p>每每谈起带过的那些参加模拟赛的学生选手，总教练总是夸赞不已，如数家珍，“他们个个都特别的棒！信息学竞赛培养人才是讲究层次的，我们培养的都是高水平的尖子学生，而不是把所有的孩子生拉硬拽，强迫性地拉到模拟赛这个战车上”。</p>
+<p>宗旨明确，定位清楚，模拟赛自然就不会走岔道了。</p>
+<p>谁也没想到，教练组这帮人简直像是一群外星人，对模拟赛数据可以“灵活处理”这种天上掉馅饼的“好事”非但没领情，反倒凑在一块儿写了一份书面报告递交学校教学管理部门。理由是，模拟赛属于课外科学教育活动，主要是针对那些有兴趣、同时学有余力的学生的，没有必要和功利性目标挂钩，甚至提出，要与任何功利性的目标严格划清界限。</p>
+<p>坚守往往是艰难的，但不能因为艰难而不坚守。为了坚守宗旨，教练组把模拟赛始终规范在学校课外活动的范围内、规范在学有余力的孩子圈子里，没有让其泛滥到社会上演变成一场教育的灾难。</p>
+<h2 id="依法治赛"><a href="#依法治赛" class="headerlink" title="依法治赛"></a>依法治赛</h2><p>当过农民、炼过钢、计算机专业毕业的赵飞羽，平时爱好读点文史哲方面的书。在他阅读的书目中，他尤为喜欢汉译世界学术名著丛书中的《联邦党人文集》，还有《美国宪法原理》，中国学者易中天以文学笔法撰写的《美国宪法的诞生和我们的反思》，翻来覆去读过数次。</p>
+<p>自从进入河南省实验中学信息学竞赛团队并开始参加模拟赛以后，赵飞羽脑子里始终盘旋着一个挥之不去的问题，模拟赛是不是应该制定一个体现“法的精神”和“法的基本要义”的大法？</p>
+<p>在他看来，模拟赛在管理上存在的许多问题是显而易见的。</p>
+<p>——一年一度的模拟赛，每次都会下发实施要点，不到一页纸，主要是关于参赛报名的要求。关于模拟赛的评分、评奖、申诉、惩罚虽然也有规则，但都存在组织者的头脑中，没有公开的文字材料可查。这样，同样的问题，在不同的人、不同时间可能有不同的理解，容易产生歧义。</p>
+<p>——随着模拟赛的不断创新变革，它已慢慢演变成了一个系列性的活动，组织机构和各省的训练网络也日益变得复杂起来，另外还有培训、教练评级、激励、承办申请、考评、技术规则等内容，如果没有一个让每个参与的人都可以看得见并明了的规则，简直是不可想象的。</p>
+<p>——在许多地方，许多事情往往表现为“政策”，而政策是政策的推行者单方面制定的。“政策”可以修改，甚至可以“朝令夕改”，但它却不能有继承性地“修正”。另外，有些政策往往锁在抽屉里，他知道，你不知道。而这些政策有时就像一支秘密武器，需要的时候供人拿出来使用。</p>
+<p>思考再三，赵飞羽终于把一些事情彻底想明白了。</p>
+<p>首先，做任何事都要有规则，况且模拟赛是一件较复杂的事，它涉及面很广，必须要有一套规则。规则也是模拟赛的“大法”。既然作为“法”，就不能只做原则规定，应该非常具体，可以操作；既然作为“法”，就必须对公众公开，参与者不仅可以据此维护自己的权益，同时可以依法监督组织者；既然作为法，所规定的条款就必须具有刚性，无条件执行。</p>
+<p>于是，一场依法治赛的基础建设开始了。从进入团队以来，赵飞羽已先后参与完成了《模拟赛命题规范》、《模拟赛数据审核条例》、《模拟赛申诉处理办法》、《模拟赛组织指南》等大大小小十余个条例。</p>
+<p>自从公布了条例，各级组织单位以及教练、学生都知道了怎么参加模拟赛活动，对选手有什么要求，什么成绩可以获奖等。组织方也明确了自己的职责，什么时间该做什么，依照怎样的规则去做。</p>
+<p>条例对活动组织者有严格的约束：如命题组成员的入选者，必须签署责任承诺书；参与命题和数据审核者，必须接受回避原则，不能参与任何形式的辅导和培训，否则必须离开团队。曾经有一位命题组成员涉嫌漏题，组织方立刻给予警告，并最终解除其担任的职务。</p>
+<p>条例可以保障参赛者的权益。条例规定，模拟赛结果公布后，学生如发现问题可以提出申诉，组织方当场受理解决。对模拟赛过程中发生的不规范甚至舞弊行为，接受署名投诉，对所有的投诉均进行调查并给投诉人以书面答复且保护投诉人。</p>
+<p>实践证明，自从有了大法，赵飞羽的模拟赛遇到各种情况均可以依据规章处理，且各方都很信服，从而保证了模拟赛活动始终在健康的轨道上正常进行。因而有人评论说，“赵飞羽的模拟赛规章已经超出了模拟赛本身，它所具有的‘法的精神’具有普遍意义。”</p>
+<h2 id="重在交流"><a href="#重在交流" class="headerlink" title="重在交流"></a>重在交流</h2><p>河南省实验中学信息学竞赛教练组从不在模拟赛之前给选手们下达硬性的成绩指标，相反，会给选手们精心准备一些小礼物，“看谁交的朋友多”。</p>
+<p>参加模拟赛的学生得到了竞赛之外的更大收获。</p>
+<p>模拟赛参赛选手赵飞羽同学在总结中写下了这样的文字：</p>
+<blockquote>
+<p>这次参加模拟赛，拿到好成绩我很高兴。但更令我高兴的是，我的能力得到了提高和见识得到了扩展。记得第一次和其他学校的选手交流，我们几个人插不上一句话，只是站在一旁听别人唱独角戏，当时的感觉是无奈。</p>
+<p>但经过多次模拟赛的交流后，我渐渐地结识了许多校内外很好的朋友。我们一起比赛、一起生活、一起玩乐，我们互赠礼物，合影留念。经过多次接触，我发现他们虽然可能在编程方面比不上我们，但是个个都很活泼、多才多艺。在赛后交流会上，他们能歌善舞，在自由活动时间，他们会围成一圈玩游戏，聊天唱歌。</p>
+<p>人们都说，未来需要的是十字型的人才。譬如比尔·盖茨不仅会编程序，也擅长交际、演说、管理。我的梦想告诉我，我不仅要对某方面有深入的研究，还须有广博的知识文化。我已经为接下来的学习制订了具体计划。我相信，剩下的时间将同样是为梦想拼搏的时间，更加精彩的时间。</p>
+</blockquote>
+<p>在人们眼里，这些十六七岁的中学生还是些孩子，可是经过模拟赛的他们，显然已经成长了，成熟了。</p>
+<p>在人们眼里，赵飞羽的模拟赛数据一定没有问题。</p>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a target="_blank" rel="noopener" href="https://github.com/baotianxia">BaoTx</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://black-pap.github.io/2026/12/27/%E5%81%9A%E5%B9%B2%E5%87%80%E7%9A%84%E6%A8%A1%E6%8B%9F%E8%B5%9B/">https://black-pap.github.io/2026/12/27/%E5%81%9A%E5%B9%B2%E5%87%80%E7%9A%84%E6%A8%A1%E6%8B%9F%E8%B5%9B/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本文由 BaoTx 投稿，转载请联系作者。</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/time-2026-12/">time:2026-12</a><a class="post-meta__tags" href="/tags/type-%E5%A8%B1%E4%B9%90/">type:娱乐</a><a class="post-meta__tags" href="/tags/mention-ee-feiyu-ee/">mention:ee_feiyu_ee</a><a class="post-meta__tags" href="/tags/author-BaoTx/">author:BaoTx</a><a class="post-meta__tags" href="/tags/object-OI/">object:OI</a></div><div class="post-share"><div class="social-share" data-image="/img/black-pap.png" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related" href="/2026/12/27/%E4%BC%9A%E8%AF%8A%E6%8A%A5%E5%91%8A/" title="会诊报告"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">会诊报告</div></div><div class="info-2"><div class="info-item-1">对同学的采访</div></div></div></a><a class="pagination-related" href="/2026/12/27/black-pap-%E5%88%9B%E5%88%8A%E5%8F%B7/" title="black-pap 创刊号"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">black-pap 创刊号</div></div><div class="info-2"><div class="info-item-1">black报为什么创刊？从机房的 AC 和 WA 说起，认识「史记」「杂谈」「树洞」和「客窗」四个栏目，了解如何投稿。</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/2026/12/27/%E4%BC%9A%E8%AF%8A%E6%8A%A5%E5%91%8A/" title="会诊报告"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-27</div><div class="info-item-2">会诊报告</div></div><div class="info-2"><div class="info-item-1">对同学的采访</div></div></div></a><a class="pagination-related" href="/2026/12/27/black-pap-%E5%88%9B%E5%88%8A%E5%8F%B7/" title="black-pap 创刊号"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-27</div><div class="info-item-2">black-pap 创刊号</div></div><div class="info-2"><div class="info-item-1">black报为什么创刊？从机房的 AC 和 WA 说起，认识「史记」「杂谈」「树洞」和「客窗」四个栏目，了解如何投稿。</div></div></div></a><a class="pagination-related" href="/2026/12/27/hello-world/" title="你好，世界！"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-27</div><div class="info-item-2">你好，世界！</div></div><div class="info-2"><div class="info-item-1">black报使用 Hexo 搭建。这篇入门指南介绍如何新建文章、在本地预览并发布到 GitHub Pages。</div></div></div></a></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/black-pap.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">Black报</div><div class="author-info-description">Black报是一份记录校园生活的报刊。读校园故事、比赛回忆和同学们的杂谈，也欢迎向编辑部投稿。</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">4</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">9</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">2</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/black-pap/black-pap.github.io"><i class="fab fa-github"></i><span>查看本站源码</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">欢迎阅读 black报！</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%BB%9D%E4%B8%8D%E6%94%BE%E6%B0%B4"><span class="toc-number">1.</span> <span class="toc-text">绝不放水</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%97%E6%97%A8%E4%B8%8D%E5%8F%98"><span class="toc-number">2.</span> <span class="toc-text">宗旨不变</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BE%9D%E6%B3%95%E6%B2%BB%E8%B5%9B"><span class="toc-number">3.</span> <span class="toc-text">依法治赛</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%87%8D%E5%9C%A8%E4%BA%A4%E6%B5%81"><span class="toc-number">4.</span> <span class="toc-text">重在交流</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/27/%E4%BC%9A%E8%AF%8A%E6%8A%A5%E5%91%8A/" title="会诊报告">会诊报告</a><time datetime="2026-12-27T09:57:25.000Z" title="发表于 2026-12-27 17:57:25">2026-12-27</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/27/%E5%81%9A%E5%B9%B2%E5%87%80%E7%9A%84%E6%A8%A1%E6%8B%9F%E8%B5%9B/" title="做干净的模拟赛——赵飞羽的数据一定没有问题">做干净的模拟赛——赵飞羽的数据一定没有问题</a><time datetime="2026-12-27T05:06:26.000Z" title="发表于 2026-12-27 13:06:26">2026-12-27</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/27/black-pap-%E5%88%9B%E5%88%8A%E5%8F%B7/" title="black-pap 创刊号">black-pap 创刊号</a><time datetime="2026-12-27T03:38:53.000Z" title="发表于 2026-12-27 11:38:53">2026-12-27</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/27/hello-world/" title="你好，世界！">你好，世界！</a><time datetime="2026-12-27T03:13:35.000Z" title="发表于 2026-12-27 11:13:35">2026-12-27</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.3</a></span></div><div class="footer_custom_text">© black报</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.3"></script><script src="/js/main.js?v=5.7.3"></script><div class="js-pjax"><script>(() => {
+  const changeScriptToMath = article => {
+    article.querySelectorAll('script[type^="math/tex"]').forEach(el => {
+      const display = /mode=display/.test(el.type)
+      const node = document.createElement(display ? 'div' : 'span')
+      node.textContent = display
+        ? `$$${el.textContent}$$`
+        : `$${el.textContent}$`
+      el.parentNode.replaceChild(node, el)
+    })
+  }
+
+  const loadMathjax = () => {
+    const article = document.getElementById('article-container') || document.body
+    if (!article || article.querySelector('.hbe-container')) return
+    changeScriptToMath(article)
+
+    if (!window.MathJax) {
+      window.MathJax = {
+        loader: {
+          load: [
+            // Four font extension packages (optional)
+            //- '[tex]/bbm',
+            //- '[tex]/bboldx',
+            //- '[tex]/dsfont',
+            '[tex]/mhchem',
+            'ui/lazy'
+          ],
+          paths: {
+            'mathjax-newcm': '[mathjax]/../@mathjax/mathjax-newcm-font',
+
+            //- // Four font extension packages (optional)
+            //- 'mathjax-bbm-extension': '[mathjax]/../@mathjax/mathjax-bbm-font-extension',
+            //- 'mathjax-bboldx-extension': '[mathjax]/../@mathjax/mathjax-bboldx-font-extension',
+            //- 'mathjax-dsfont-extension': '[mathjax]/../@mathjax/mathjax-dsfont-font-extension',
+            'mathjax-mhchem-extension': '[mathjax]/../@mathjax/mathjax-mhchem-font-extension'
+          }
+        },
+        output: {
+          font: 'mathjax-newcm',
+        },
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          tags: 'none',
+          packages: {
+            '[+]': [
+              'mhchem'
+            ]
+          }
+        },
+        chtml: {
+          scale: 1.1
+        },
+        options: {
+          lazyMargin: '200px',
+          enableMenu: true,
+          menuOptions: {
+            settings: {
+              enrich: false  // Turn off Braille and voice narration text automatic generation
+            }
+          },
+        }
+      }
+
+      const script = document.createElement('script')
+      script.src = 'https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.min.js'
+      script.id = 'MathJax-script'
+      script.async = true
+      document.head.appendChild(script)
+    } else {
+      MathJax.typesetClear()
+      MathJax.typesetPromise([ article ])
+    }
+  }
+
+  btf.addGlobalFn('encrypt', loadMathjax, 'mathjax')
+  if (window.pjax) loadMathjax()
+  else if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadMathjax)
+  else loadMathjax()
+})()</script></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
