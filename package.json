@@ -3,9 +3,11 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
+    "prebuild": "node scripts/copy-custom-templates.js",
     "build": "hexo generate",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
+    "preserver": "node scripts/copy-custom-templates.js",
     "server": "hexo server"
   },
   "hexo": {

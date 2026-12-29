@@ -13,18 +13,7 @@ function patchFile(filePath, replacer) {
 hexo.extend.filter.register('before_generate', function () {
   const themeLayout = path.join(hexo.base_dir, 'node_modules', 'hexo-theme-butterfly', 'layout');
 
-  const customTemplates = [
-    ['custom/tags.pug', 'includes/page/tags.pug'],
-    ['custom/card_tags.pug', 'includes/widget/card_tags.pug']
-  ];
-  customTemplates.forEach(([source, destination]) => {
-    fs.copyFileSync(
-      path.join(hexo.base_dir, source),
-      path.join(themeLayout, destination)
-    );
-  });
-
-  // 标签页与侧栏模板由 Hexo Butterfly 原版模板直接渲染。
+  // 标签页与侧栏模板在 Hexo 启动前由 npm 生命周期脚本覆盖。
 
   // 3. 标签归档页大标题去前缀
   const headerIndex = path.join(themeLayout, 'includes', 'header', 'index.pug');
