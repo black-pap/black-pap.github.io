@@ -26,4 +26,5 @@ hexo.extend.filter.register('before_generate', function () {
   patchFile(archivePug, content =>
     content.replace(/^([ \t]*span=).*_p\(['"]page\.tag['"]\).*$/gm, '$1 page.tag')
   );
+
 });

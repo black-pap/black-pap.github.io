@@ -111,6 +111,22 @@ samp {
   outline-offset: 3px;
 }
 
+#aside-content .card-widget,
+#aside-content .card-widget:hover {
+  margin-bottom: 16px;
+  border: 1px solid color-mix(in srgb, var(--font-color) 10%, transparent);
+  border-radius: 8px;
+  background: var(--card-bg) !important;
+  box-shadow: 0 3px 14px color-mix(in srgb, var(--font-color) 8%, transparent) !important;
+  transform: none !important;
+  transition: border-color 0.2s, box-shadow 0.2s !important;
+}
+
+#aside-content .card-widget:hover {
+  border-color: color-mix(in srgb, var(--site-accent) 32%, transparent);
+  box-shadow: 0 5px 18px color-mix(in srgb, var(--font-color) 12%, transparent) !important;
+}
+
 #aside-content .item-headline {
   display: flex;
   align-items: center;
@@ -145,16 +161,25 @@ samp {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 9px 2px !important;
-  border-radius: 0;
-  background: transparent !important;
+  padding: 9px 10px !important;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--font-color) 4%, transparent) !important;
   color: var(--font-color) !important;
   font-size: 0.92rem;
   font-weight: 600;
+  transition: background-color 0.18s, color 0.18s, transform 0.18s;
 }
 
 #aside-content .card-categories .card-category-list-link:hover {
+  background: color-mix(in srgb, var(--site-accent) 10%, var(--card-bg)) !important;
   color: var(--site-accent) !important;
+  transform: translateX(2px);
+}
+
+#aside-content .card-categories .card-category-list-link:active,
+#aside-content .card-recent-post a.title:active,
+#aside-content .card-archives .card-archive-list-item a:active {
+  transform: translateY(1px);
 }
 
 #aside-content .card-categories .card-category-list-count {
@@ -233,6 +258,52 @@ samp {
   background: var(--tag-tone);
   color: #fff;
   text-decoration: none;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--tag-tone) 26%, transparent);
+}
+
+#aside-content .custom-aside-tags .tag-link:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+#aside-content .card-recent-post a.title {
+  display: block;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: background-color 0.18s, color 0.18s, transform 0.18s;
+}
+
+#aside-content .card-recent-post a.title:hover {
+  background: color-mix(in srgb, var(--site-accent) 8%, var(--card-bg));
+  color: var(--site-accent) !important;
+  transform: translateX(2px);
+}
+
+#aside-content .card-archives .card-archive-list-item a {
+  display: block;
+  padding: 7px 10px !important;
+  border-radius: 6px;
+  transition: background-color 0.18s, color 0.18s, transform 0.18s;
+}
+
+#aside-content .card-archives .card-archive-list-item a:hover {
+  background: color-mix(in srgb, var(--site-accent) 8%, var(--card-bg)) !important;
+  color: var(--site-accent) !important;
+  text-decoration: none;
+  transform: translateX(2px);
+}
+
+#aside-content .card-info .site-data > a {
+  padding: 8px 5px;
+  border-radius: 6px;
+  transition: background-color 0.18s, color 0.18s, transform 0.18s;
+}
+
+#aside-content .card-info .site-data > a:hover {
+  background: color-mix(in srgb, var(--site-accent) 8%, var(--card-bg));
+  color: var(--site-accent) !important;
+  transform: translateY(-1px);
 }
 
 .custom-tag-groups .tag-group {
@@ -280,6 +351,7 @@ samp {
 }
 
 .category-lists .category-list-item {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -293,23 +365,37 @@ samp {
   transition: border-color 0.2s, transform 0.2s;
 }
 
+.category-lists .category-list-item::before {
+  content: none;
+}
+
 .category-lists .category-list-item:hover {
   border-color: var(--site-accent);
   transform: translateY(-1px);
 }
 
 .category-lists .category-list-link {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 56px 0 14px;
   color: var(--font-color);
   font-weight: 650;
 }
 
 .category-lists .category-list-count {
+  position: absolute;
+  z-index: 2;
+  right: 14px;
   min-width: 1.8em;
   padding: 1px 7px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--font-color) 8%, transparent);
   color: var(--font-color);
   font-size: 0.8rem;
+  pointer-events: none;
   text-align: center;
 }
 
