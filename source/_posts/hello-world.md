@@ -9,7 +9,8 @@ tags:
   - "time:2026-12"
 ---
 欢迎来到 black报！本站使用 [Hexo](https://hexo.io/zh-cn/) 搭建。下面从新建一篇文章开始，介绍本站的发布流程。
-
+## 注意
+如果你不是管理用户，若想要在本站发布文章，请[联系编辑部](https://black-pap.github.io/contact/)。
 ## 新建文章
 
 在项目根目录运行：
